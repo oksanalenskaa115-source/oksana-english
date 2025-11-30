@@ -1,0 +1,234 @@
+Конечно! Вот обновлённая версия HTML-кода, в которой **полностью удалена строка**:  
+> «Мои ученики не просто учат язык — они полюбляют его!»
+
+Всё остальное — тёмная тема, иконки, яркие кнопки, фиксированная навигация — осталось без изменений.
+
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Оксана — репетитор английского для детей</title>
+  <!-- Подключение Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    /* Общие стили */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #0f0f15;
+      color: #f5f5f7;
+      line-height: 1.6;
+    }
+
+    /* Фиксированная навигация */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: #121217;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #e0e0ff;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.8rem;
+    }
+
+    .nav-links a {
+      color: #c5c5d6;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .nav-links a:hover {
+      color: #ffcc00;
+    }
+
+    /* Основной контент */
+    main {
+      margin-top: 80px;
+      padding: 2rem;
+      max-width: 1000px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    section {
+      margin-bottom: 3rem;
+      padding: 1.5rem;
+      background: rgba(25, 25, 35, 0.6);
+      border-radius: 16px;
+      border-left: 4px solid #ff66b2;
+    }
+
+    h1, h2, h3 {
+      margin-bottom: 1rem;
+      color: #ffffff;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      background: linear-gradient(90deg, #ffcc00, #ff66b2);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-size: 1.8rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      color: #d0d0e0;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      background: linear-gradient(135deg, #ff66b2, #ffcc00);
+      color: #000;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 30px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 10px rgba(255, 102, 178, 0.4);
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 15px rgba(255, 102, 178, 0.6);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #8888aa;
+      font-size: 0.9rem;
+    }
+
+    /* Анимации */
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    .highlight {
+      animation: pulse 2s infinite;
+    }
+
+    /* Адаптивность */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        padding: 1rem;
+      }
+      .nav-links {
+        margin-top: 1rem;
+        gap: 1.2rem;
+      }
+      h1 {
+        font-size: 2.2rem;
+      }
+      h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Навигация с иконками -->
+  <nav>
+    <div class="logo">
+      <i class="fas fa-language"></i> Оксана English
+    </div>
+    <div class="nav-links">
+      <a href="#about"><i class="fas fa-user"></i> Обо мне</a>
+      <a href="#methods"><i class="fas fa-chalkboard-teacher"></i> Методика</a>
+      <a href="#prices"><i class="fas fa-tag"></i> Цены</a>
+      <a href="#contact"><i class="fas fa-envelope"></i> Контакты</a>
+    </div>
+  </nav>
+
+  <!-- Основное содержимое -->
+  <main>
+    <section>
+      <h1><i class="fas fa-sparkles"></i> Английский — легко и просто!</h1>
+      <p>Привет! Меня зовут Оксана, и я уже <strong>16 лет</strong> помогаю детям 5–14 лет уверенно говорить, читать и понимать английский язык.</p>
+      <a href="#contact" class="btn highlight"><i class="fas fa-calendar-check"></i> Записаться на пробный урок</a>
+    </section>
+
+    <section id="about">
+      <h2><i class="fas fa-user-graduate"></i> Обо мне</h2>
+      <p>Я — сертифицированный репетитор английского языка с богатым опытом работы в онлайн-формате.</p>
+    </section>
+
+    <section id="methods">
+      <h2><i class="fas fa-puzzle-piece"></i> Методика</h2>
+      <p>Использую <strong>проверенные методики</strong> и игровые форматы, чтобы сделать обучение увлекательным. Объясняю грамматику простыми словами, развиваем разговорную речь и читаем интересные тексты.</p>
+      <p>
+        <i class="fas fa-check-circle" style="color: #4cff8a; margin-right: 0.4rem;"></i> Индивидуальный подход<br>
+        <i class="fas fa-check-circle" style="color: #4cff8a; margin-right: 0.4rem;"></i> Гарантированный прогресс<br>
+        <i class="fas fa-check-circle" style="color: #4cff8a; margin-right: 0.4rem;"></i> Удобный онлайн-формат
+      </p>
+    </section>
+
+    <section id="prices">
+      <h2><i class="fas fa-coins"></i> Цены</h2>
+      <p><strong>Индивидуальное занятие (40 мин):</strong> 1300 ₽<br>
+         <strong>Групповое занятие (40 мин):</strong> 1000 ₽</p>
+      <p><i class="fas fa-shield-alt" style="color: #ffcc00;"></i> Первое занятие — с гарантией результата или возврат денег!</p>
+    </section>
+
+    <section id="contact">
+      <h2><i class="fas fa-paper-plane"></i> Связаться со мной</h2>
+      <p>Готовы начать? Напишите мне в Telegram или WhatsApp — и уже завтра ваш ребёнок сделает первый шаг к свободному английскому!</p>
+      <a href="https://t.me/your_username" class="btn"><i class="fab fa-telegram"></i> Написать в Telegram</a>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Оксана — репетитор английского для детей 5–14 лет
+  </footer>
+
+</body>
+</html>
+```
+
+---
+
+Теперь раздел **«Обо мне»** содержит только факт о вашем опыте и формате работы — лаконично и профессионально.
+
+Готовы опубликовать? 😊  
+Напомните, если понадобится помощь с загрузкой на Netlify или GitHub!
